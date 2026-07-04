@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Favorites - AI Government Scheme Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="results-body">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="header-icon">🏛️</span>
+      <div>
+        <h1 class="header-title">AI BASED GOVERNMENT SCHEME ANALYZER</h1>
+        <p class="header-sub">Discover schemes you are eligible for — instantly</p>
+      </div>
+      <div class="header-actions">
+        <a href="/results" class="btn-secondary">← Back to Schemes</a>
+        <a href="/logout" class="btn-danger">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="fav-header">
+      <h2>❤️ My Favorite Schemes</h2>
+      <span class="count-badge">{{ schemes|length }} Saved</span>
+    </div>
+
+    {% if schemes %}
+    <div class="cards">
+      {% for scheme in schemes %}
+      <div class="card">
+        <div class="card-top">
+          <span class="badge badge-{{ scheme['Interest']|lower }}">{{ scheme["Interest"] }}</span>
+          <form method="POST" action="/favorite/remove" style="margin:0" onclick="event.stopPropagation()">
+            <input type="hidden" name="scheme_name" value="{{ scheme['Scheme Name'] }}">
+            <button type="submit" class="fav-btn active" title="Remove from Favorites">❤️ Remove</button>
+          </form>
+        </div>
+        <h3 class="card-title">{{ scheme["Scheme Name"] }}</h3>
+        <p class="card-desc">{{ scheme["Description"] }}</p>
+        <div class="card-meta">
+          <span>👥 {{ scheme["Gender"] }}</span>
+          <span>🎂 {{ scheme["Min Age"] }}–{{ scheme["Max Age"] }} yrs</span>
+          <span>🏷️ {{ scheme["Category"] }}</span>
+          <span>💰 {{ scheme["Income Limit"] }}</span>
+        </div>
+        <div class="share-row" onclick="event.stopPropagation()">
+          <a class="card-link" href="{{ scheme['Website'] }}" target="_blank" rel="noopener noreferrer">🔗 Visit Official Website →</a>
+          <button class="share-btn share-copy" onclick="event.stopPropagation(); copyLink('{{ scheme['Website'] }}', this)">🔗 Copy Link</button>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="no-results">
+      <div class="no-results-icon">🤍</div>
+      <h3>No favorites yet</h3>
+      <p>Go back to schemes and click 🤍 to save your favorites</p>
+      <a href="/results" class="btn-primary">Browse Schemes</a>
+    </div>
+    {% endif %}
+
+  </div>
+
+<script>
+function copyLink(url, btn) {
+  navigator.clipboard.writeText(url).then(() => {
+    btn.textContent = '✅ Copied!';
+    setTimeout(() => btn.textContent = '🔗 Copy Link', 2000);
+  });
+}
+</script>
+</body>
+</html>

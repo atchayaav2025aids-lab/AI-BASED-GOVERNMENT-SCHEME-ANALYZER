@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Eligible Schemes - AI Government Scheme Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="results-body">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="header-icon">🏛️</span>
+      <div>
+        <h1 class="header-title">AI BASED GOVERNMENT SCHEME ANALYZER</h1>
+        <p class="header-sub">Discover schemes you are eligible for — instantly</p>
+      </div>
+      <div class="header-actions">
+        <a href="/favorites" class="btn-fav">❤️ Favorites</a>
+        <a href="/profile" class="btn-secondary">✏️ Edit Profile</a>
+        <a href="/logout" class="btn-danger">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="profile-bar">
+      <div class="profile-chips">
+        <span class="chip chip-blue">👤 {{ username }}</span>
+        <span class="chip">🎂 Age: {{ profile.age }}</span>
+        <span class="chip">👥 {{ profile.gender }}</span>
+        {% if profile.category %}<span class="chip">🏷️ {{ profile.category }}</span>{% endif %}
+        {% if profile.income %}<span class="chip">💰 ₹{{ profile.income }}</span>{% endif %}
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <form action="/results" method="POST" class="filter-form">
+        <label>Filter by Interest:</label>
+        <select name="interest">
+          <option value="">All Categories</option>
+          <option value="Education" {% if interest == "Education" %}selected{% endif %}>📚 Education / Scholarship</option>
+          <option value="Farming" {% if interest == "Farming" %}selected{% endif %}>🌾 Farming / Agriculture</option>
+          <option value="Women" {% if interest == "Women" %}selected{% endif %}>👩 Women</option>
+          <option value="Welfare" {% if interest == "Welfare" %}selected{% endif %}>🤝 Welfare</option>
+          <option value="Business" {% if interest == "Business" %}selected{% endif %}>💼 Business</option>
+        </select>
+        <button type="submit" class="btn-primary">Apply Filter</button>
+        {% if interest %}<a href="/results" class="btn-secondary">✕ Clear</a>{% endif %}
+      </form>
+      <div class="count-badge">✅ {{ schemes|length }} Scheme(s) Found</div>
+    </div>
+
+    {% if schemes %}
+    <div class="cards">
+      {% for scheme in schemes %}
+      <div class="card">
+        <div class="card-top">
+          <span class="card-number">{{ loop.index }}</span>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <span class="badge badge-{{ scheme['Interest']|lower }}">{{ scheme["Interest"] }}</span>
+            <!-- Favorite Button -->
+            {% if scheme["Scheme Name"] in favorites %}
+            <form method="POST" action="/favorite/remove" style="margin:0" onclick="event.stopPropagation()">
+              <input type="hidden" name="scheme_name" value="{{ scheme['Scheme Name'] }}">
+              <button type="submit" class="fav-btn active" title="Remove from Favorites">❤️</button>
+            </form>
+            {% else %}
+            <form method="POST" action="/favorite/add" style="margin:0" onclick="event.stopPropagation()">
+              <input type="hidden" name="scheme_name" value="{{ scheme['Scheme Name'] }}">
+              <button type="submit" class="fav-btn" title="Add to Favorites">🤍</button>
+            </form>
+            {% endif %}
+          </div>
+        </div>
+        <h3 class="card-title">{{ scheme["Scheme Name"] }}</h3>
+        <div class="score-bar-wrap">
+          <div class="score-label">
+            {% if scheme.score == 100 %}
+              🟢 You are <strong>{{ scheme.score }}%</strong> eligible for this scheme
+            {% elif scheme.score >= 75 %}
+              🟡 You are <strong>{{ scheme.score }}%</strong> eligible for this scheme
+            {% else %}
+              🟠 You are <strong>{{ scheme.score }}%</strong> eligible for this scheme
+            {% endif %}
+          </div>
+          <div class="score-bar">
+            <div class="score-fill score-{{ 'high' if scheme.score == 100 else ('mid' if scheme.score >= 75 else 'low') }}" style="width: {{ scheme.score }}%"></div>
+          </div>
+          <div class="score-checks">
+            {% for label, passed in scheme.breakdown %}
+            <span class="check {{ 'pass' if passed else 'fail' }}">{{ '✔' if passed else '✘' }} {{ label }}</span>
+            {% endfor %}
+          </div>
+        </div>
+        <p class="card-desc">{{ scheme["Description"] }}</p>
+        <div class="card-meta">
+          <span>👥 {{ scheme["Gender"] }}</span>
+          <span>🎂 {{ scheme["Min Age"] }}–{{ scheme["Max Age"] }} yrs</span>
+          <span>🏷️ {{ scheme["Category"] }}</span>
+          <span>💰 {{ scheme["Income Limit"] }}</span>
+        </div>
+        <div class="share-row" onclick="event.stopPropagation()">
+          <a class="card-link" href="{{ scheme['Website'] }}" target="_blank" rel="noopener noreferrer">🔗 Visit Official Website →</a>
+          <button class="share-btn share-copy" onclick="event.stopPropagation(); copyLink('{{ scheme['Website'] }}', this)">🔗 Copy Link</button>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="no-results">
+      <div class="no-results-icon">😔</div>
+      <h3>No schemes found matching your profile</h3>
+      <p>Try updating your profile or clearing the interest filter</p>
+      <a href="/profile" class="btn-primary">Update Profile</a>
+    </div>
+    {% endif %}
+
+  </div>
+
+<script>
+function copyLink(url, btn) {
+  navigator.clipboard.writeText(url).then(() => {
+    btn.textContent = '✅ Copied!';
+    setTimeout(() => btn.textContent = '🔗 Copy Link', 2000);
+  });
+}
+</script>
+</body>
+</html>

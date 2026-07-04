@@ -1,0 +1,196 @@
+OK|200|PM-Kisan|https://pmkisan.gov.in
+OK|200|Pradhan Mantri Matru Vandana Yojana|https://pmmvy.wcd.gov.in
+FAIL|000|National Social Assistance Programme (NSAP)|https://nsap.nic.in
+FAIL|000|Indira Gandhi National Old Age Pension Scheme|https://nsap.nic.in
+OK|200|Central Sector Scheme of Scholarship|https://scholarships.gov.in
+OK|200|Post Matric Scholarship Scheme|https://scholarships.gov.in
+OK|200|Pre Matric Scholarship Scheme|https://scholarships.gov.in
+OK|200|Agriculture Infrastructure Fund|https://agriinfra.dac.gov.in
+OK|200|Pradhan Mantri Mudra Yojana|https://www.mudra.org.in
+FAIL|404|Stand Up India Scheme|https://www.standupmitra.in
+FAIL|404|Atal Pension Yojana|https://www.pfrda.org.in/index1.cshtml?lsid=712
+OK|200|Pradhan Mantri Jeevan Jyoti Bima Yojana|https://jansuraksha.gov.in
+OK|200|Pradhan Mantri Suraksha Bima Yojana|https://jansuraksha.gov.in
+OK|200|Sukanya Samriddhi Yojana|https://www.nsiindia.gov.in/(S(razwsm45gxpjaa55ypbiqe45))/InternalPage.aspx?Id_Pk=89
+FAIL|000|Beti Bachao Beti Padhao|https://wcd.nic.in/bbbp-schemes
+OK|200|National Means Cum Merit Scholarship|https://scholarships.gov.in
+OK|200|PM Ujjwala Yojana|https://pmuy.gov.in
+OK|200|PM Awas Yojana|https://pmaymis.gov.in
+OK|200|National Pension System|https://www.npstrust.org.in
+FAIL|000|Indira Gandhi National Widow Pension Scheme|https://nsap.nic.in
+OK|200|PM Vishwakarma Scheme|https://pmvishwakarma.gov.in
+OK|200|Kisan Credit Card Scheme|https://www.nabard.org/content.aspx?id=572
+OK|200|Skill India Mission|https://www.skillindia.gov.in
+OK|200|Ayushman Bharat|https://pmjay.gov.in
+FAIL|000|Jan Dhan Yojana|https://pmjdy.gov.in
+OK|200|PM Fasal Bima Yojana|https://pmfby.gov.in
+OK|200|PM Garib Kalyan Anna Yojana|https://dfpd.gov.in
+OK|200|National Apprenticeship Promotion Scheme|https://www.apprenticeshipindia.org
+OK|200|National Scholarship Portal (NSP)|https://scholarships.gov.in
+FAIL|404|Pragati Scholarship for Girls (AICTE)|https://www.aicte-india.org/schemes/students-development-schemes/Pragati-Scholarship
+FAIL|404|Saksham Scholarship (AICTE)|https://www.aicte-india.org/schemes/students-development-schemes/Saksham-Scholarship
+OK|200|Ishan Uday Scholarship NE Region|https://scholarships.gov.in
+OK|200|INSPIRE Scholarship (DST)|https://online-inspire.gov.in
+FAIL|000|Maulana Azad National Fellowship|https://maef.nic.in
+OK|200|National Fellowship for SC Students|https://socialjustice.gov.in
+OK|200|Rajiv Gandhi National Fellowship (ST)|https://tribal.nic.in
+OK|200|Begum Hazrat Mahal National Scholarship|https://scholarships.gov.in
+OK|200|Dr Ambedkar Post Matric Scholarship OBC|https://scholarships.gov.in
+OK|200|Scholarship for Top Class Education SC|https://scholarships.gov.in
+OK|200|PM Scholarship Scheme for RPF|https://scholarships.gov.in
+OK|200|PM Scholarship for Central Armed Police|https://scholarships.gov.in
+OK|200|Indira Gandhi PG Scholarship for Single Girl|https://www.ugc.ac.in
+OK|200|Sarva Shiksha Abhiyan (SSA)|https://samagra.education.gov.in
+FAIL|000|Mid Day Meal Scheme|https://mdm.nic.in
+OK|200|Rashtriya Madhyamik Shiksha Abhiyan|https://samagra.education.gov.in
+OK|200|Eklavya Model Residential Schools|https://tribal.nic.in
+OK|200|Navodaya Vidyalaya Scheme|https://navodaya.gov.in
+OK|200|PM Kisan Samman Nidhi|https://pmkisan.gov.in
+OK|200|Soil Health Card Scheme|https://soilhealth.dac.gov.in
+FAIL|000|Paramparagat Krishi Vikas Yojana|https://pgsindia-ncof.gov.in
+OK|200|National Food Security Mission|https://nfsm.gov.in
+FAIL|000|Rashtriya Krishi Vikas Yojana|https://rkvy.nic.in
+OK|200|National Horticulture Mission|https://nhb.gov.in
+OK|200|PM Krishi Sinchai Yojana|https://pmksy.gov.in
+OK|200|National Livestock Mission|https://nlm.udyamimitra.in
+OK|200|Blue Revolution Scheme (Fisheries)|https://dof.gov.in
+OK|200|PM Matsya Sampada Yojana|https://pmmsy.dof.gov.in
+OK|200|Dairy Entrepreneurship Development Scheme|https://www.nabard.org
+OK|200|National Beekeeping Honey Mission|https://nbb.gov.in
+FAIL|404|Agri Clinics and Agri Business Centres|https://www.manage.gov.in/agriClinics
+OK|200|e-NAM (National Agriculture Market)|https://enam.gov.in
+FAIL|000|Pradhan Mantri Annadata Aay SanraksHan Abhiyan|https://agriculture.gov.in
+FAIL|000|Mahila Shakti Kendra|https://wcd.nic.in
+FAIL|000|Ujjwala Scheme (Women Safety)|https://wcd.nic.in
+FAIL|000|Swadhar Greh Scheme|https://wcd.nic.in
+FAIL|000|Working Women Hostel Scheme|https://wcd.nic.in
+FAIL|000|Rashtriya Mahila Kosh|https://rmk.nic.in
+FAIL|000|Nari Shakti Puraskar|https://wcd.nic.in
+OK|200|PM Matru Vandana Yojana|https://pmmvy.wcd.gov.in
+OK|200|Janani Suraksha Yojana|https://nhm.gov.in
+FAIL|000|Kishori Shakti Yojana|https://wcd.nic.in
+FAIL|000|Sabla Scheme|https://wcd.nic.in
+FAIL|000|PM Garib Kalyan Rozgar Abhiyan|https://rural.nic.in
+OK|200|MGNREGA|https://nrega.nic.in
+OK|200|PM SVANidhi Scheme|https://pmsvanidhi.mohua.gov.in
+FAIL|000|Pradhan Mantri Rozgar Protsahan Yojana|https://pmrpy.gov.in
+OK|200|Aam Aadmi Bima Yojana|https://licindia.in
+FAIL|000|Rashtriya Swasthya Bima Yojana|https://www.rsby.gov.in
+OK|200|PM Jan Arogya Yojana|https://pmjay.gov.in
+OK|200|National Rural Health Mission|https://nhm.gov.in
+OK|200|Swachh Bharat Mission|https://swachhbharatmission.gov.in
+OK|200|PM Ujjwala Yojana 2.0|https://pmuy.gov.in
+FAIL|000|Saubhagya Scheme|https://saubhagya.gov.in
+OK|200|Jal Jeevan Mission|https://jaljeevanmission.gov.in
+FAIL|000|PM Gramin Awaas Yojana|https://pmayg.nic.in
+OK|200|National Urban Livelihood Mission|https://nulm.gov.in
+FAIL|000|Pradhan Mantri Kaushal Vikas Yojana|https://www.pmkvyofficial.org
+FAIL|403|Startup India Scheme|https://www.startupindia.gov.in
+FAIL|403|Make in India|https://www.makeinindia.com
+OK|200|Digital India Programme|https://www.digitalindia.gov.in
+OK|200|PM Employment Generation Programme|https://www.kviconline.gov.in
+FAIL|000|Deendayal Antyodaya Yojana|https://aajeevika.gov.in
+FAIL|000|Indira Gandhi National Disability Pension|https://nsap.nic.in
+OK|200|Assistance to Disabled Persons Scheme|https://disabilityaffairs.gov.in
+FAIL|000|National Trust Scheme for Disabled|https://thenationaltrust.gov.in
+OK|200|Scholarship for Students with Disabilities|https://scholarships.gov.in
+OK|200|PM Vaya Vandana Yojana|https://licindia.in
+OK|200|Senior Citizen Savings Scheme|https://www.nsiindia.gov.in
+FAIL|000|Integrated Child Development Services|https://icds-wcd.nic.in
+OK|200|Poshan Abhiyaan|https://poshanabhiyaan.gov.in
+OK|200|Oasis Scholarship West Bengal|https://oasis.gov.in
+OK|200|Rajasthan Ambedkar DBT Voucher Scheme|https://sje.rajasthan.gov.in
+FAIL|000|Mukhyamantri Yuva Nestam Andhra Pradesh|https://yuvanestham.ap.gov.in
+OK|200|Pragyan Bharati Scholarship Assam|https://scholarships.gov.in
+OK|200|Dr Ambedkar Medhavi Chatravrutti Yojana|https://scholarships.gov.in
+OK|200|Ekalabya Scholarship Odisha|https://scholarships.gov.in
+OK|200|Mukhyamantri Protsahan Yojana Jharkhand|https://scholarships.gov.in
+FAIL|000|PM Kisan Maandhan Yojana|https://pmkmy.gov.in
+OK|200|Pradhan Mantri Kisan Urja Suraksha Utthan Mahabhiyan|https://pmkusum.mnre.gov.in
+OK|200|National Mission for Sustainable Agriculture|https://nmsa.dac.gov.in
+OK|200|Micro Irrigation Fund|https://www.nabard.org
+OK|200|Gramin Bhandaran Yojana|https://www.nabard.org
+FAIL|000|National Bamboo Mission|https://nbm.nic.in
+OK|200|Integrated Scheme for Agricultural Marketing|https://agmarknet.gov.in
+OK|200|Sub Mission on Agricultural Mechanization|https://farmech.dac.gov.in
+OK|200|Pradhan Mantri Formalisation of Micro Food Processing|https://mofpi.gov.in
+OK|200|National Medicinal Plants Board Scheme|https://nmpb.nic.in
+OK|200|Mukhyamantri Rajshri Yojana Rajasthan|https://wcd.rajasthan.gov.in
+OK|200|Kanyashree Prakalpa West Bengal|https://wbkanyashree.gov.in
+OK|200|Ladli Laxmi Yojana Madhya Pradesh|https://ladlilaxmi.mp.gov.in
+FAIL|000|Bhagyalakshmi Scheme Karnataka|https://wcd.kar.nic.in
+FAIL|000|Mukhyamantri Kanya Suraksha Yojana Bihar|https://wdc.bih.nic.in
+FAIL|500|Mazi Kanya Bhagyashree Maharashtra|https://womenchild.maharashtra.gov.in
+FAIL|000|Dhanalakshmi Scheme|https://wcd.nic.in
+FAIL|000|Support to Training and Employment Programme for Women|https://wcd.nic.in
+FAIL|000|Pradhan Mantri Mahila Shakti Kendra|https://wcd.nic.in
+FAIL|000|One Stop Centre Scheme|https://wcd.nic.in
+FAIL|000|Pradhan Mantri Daksh Yojana|https://pmdaksh.dosje.gov.in
+OK|200|National Action Plan for Drug Demand Reduction|https://socialjustice.gov.in
+FAIL|000|Accessible India Campaign|https://accessibleindia.gov.in
+OK|200|Pradhan Mantri Adarsh Gram Yojana|https://pmagy.gov.in
+OK|200|Van Dhan Vikas Kendra|https://trifed.tribal.gov.in
+OK|200|PM CARES for Children|https://pmcaresforchildren.in
+OK|200|National Career Service Portal|https://www.ncs.gov.in
+OK|200|Pradhan Mantri Laghu Vyapari Mandhan Yojana|https://maandhan.in
+OK|200|Antyodaya Anna Yojana|https://dfpd.gov.in
+OK|200|National Social Defence Programme|https://socialjustice.gov.in
+OK|200|Pradhan Mantri YUVA Yojana|https://www.msde.gov.in
+OK|200|SIDBI Make in India Soft Loan Fund|https://www.sidbi.in
+OK|200|Credit Guarantee Fund Trust for Micro and Small|https://www.cgtmse.in
+OK|200|Atal Innovation Mission|https://aim.gov.in
+OK|200|National SC ST Hub|https://www.scsthub.in
+OK|200|Venture Capital Fund for Scheduled Castes|https://socialjustice.gov.in
+OK|200|ASPIRE Scheme|https://www.msme.gov.in
+OK|200|Pradhan Mantri Micro Units Development Refinance|https://www.mudra.org.in
+OK|200|Zero Defect Zero Effect Scheme|https://www.msme.gov.in
+FAIL|000|Technology Upgradation Fund Scheme Textiles|https://tufs.gov.in
+OK|200|National Rural Scholarship Scheme|https://scholarships.gov.in
+OK|200|Padho Pardesh Scheme|https://www.minorityaffairs.gov.in
+OK|200|National Overseas Scholarship for SC|https://socialjustice.gov.in
+OK|200|PM Research Fellowship|https://www.pmrf.in
+OK|200|Ishan Vikas Scholarship|https://scholarships.gov.in
+OK|200|Vigyan Jyoti Scheme|https://online-inspire.gov.in
+FAIL|000|National Talent Search Scheme (NTSE)|https://ncert.nic.in
+OK|200|Sarathi Scholarship Scheme|https://scholarships.gov.in
+OK|200|Mukhyamantri Vidyarthi Protsahan Yojana HP|https://scholarships.gov.in
+OK|200|Dr APJ Abdul Kalam Scholarship|https://scholarships.gov.in
+FAIL|000|PM Kisan FPO Scheme|https://www.enam.gov.in
+OK|200|National Scheme on Welfare of Fishermen|https://dof.gov.in
+OK|200|Pradhan Mantri Krishi Sinchai Yojana AIBP|https://pmksy.gov.in
+FAIL|000|Rashtriya Gokul Mission|https://dahd.nic.in
+OK|200|National Sericulture Project|https://www.csb.gov.in
+OK|200|Integrated Development of Horticulture|https://midh.gov.in
+FAIL|000|Agricultural Technology Management Agency|https://extensionreforms.dacnet.nic.in
+OK|200|Pradhan Mantri Fasal Bima Yojana PMFBY|https://pmfby.gov.in
+OK|200|National Agriculture Market eNAM Plus|https://enam.gov.in
+FAIL|000|Crop Diversification Programme|https://agriculture.gov.in
+FAIL|000|Mahila Samakhya Programme|https://wcd.nic.in
+FAIL|000|Rajiv Gandhi Scheme for Empowerment of Adolescent Girls|https://wcd.nic.in
+FAIL|000|Nirbhaya Fund Scheme|https://wcd.nic.in
+FAIL|000|Pradhan Mantri Mahila Shakti Kendra 2.0|https://wcd.nic.in
+OK|200|Mukhyamantri Mahila Utkarsh Yojana Gujarat|https://sje.gujarat.gov.in
+FAIL|000|Mukhyamantri Kanya Vivah Yojana MP|https://mpvivahportal.nic.in
+OK|200|Widow Remarriage Scheme|https://socialjustice.gov.in
+OK|200|Maternity Benefit Programme|https://pmmvy.wcd.gov.in
+FAIL|000|Poorna Shakti Kendra Scheme|https://wcd.nic.in
+OK|200|Stree Swabhiman Initiative|https://csc.gov.in
+OK|200|Pradhan Mantri Jan Vikas Karyakram|https://www.minorityaffairs.gov.in
+OK|200|Nai Roshni Scheme|https://www.minorityaffairs.gov.in
+OK|200|Seekho Aur Kamao Scheme|https://www.minorityaffairs.gov.in
+OK|200|Hamari Dharohar Scheme|https://www.minorityaffairs.gov.in
+OK|200|National Programme for Elderly|https://socialjustice.gov.in
+OK|200|Pradhan Mantri Awaas Yojana Urban|https://pmaymis.gov.in
+OK|200|National Food Security Act|https://dfpd.gov.in
+OK|200|Pradhan Mantri Garib Kalyan Package|https://dfpd.gov.in
+OK|200|Saansad Adarsh Gram Yojana|https://saanjhi.gov.in
+OK|200|Pradhan Mantri MUDRA Yojana Tarun|https://www.mudra.org.in
+OK|200|National Small Industries Corporation Subsidy|https://www.nsic.co.in
+OK|200|Scheme of Fund for Regeneration of Traditional Industries|https://www.msme.gov.in
+OK|200|Market Development Assistance Scheme|https://www.msme.gov.in
+OK|200|Rajiv Gandhi Udyami Mitra Yojana|https://www.msme.gov.in
+OK|200|Pradhan Mantri Rozgar Yojana|https://www.msme.gov.in
+OK|200|Khadi Gramodyog Vikas Yojana|https://www.kviconline.gov.in
+FAIL|403|Udyam Registration Scheme|https://udyamregistration.gov.in
+OK|200|GeM Seller Onboarding Scheme|https://gem.gov.in
+OK|200|Production Linked Incentive Scheme MSME|https://www.msme.gov.in

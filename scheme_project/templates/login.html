@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - AI Government Scheme Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="auth-body">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="header-icon">🏛️</span>
+      <div>
+        <h1 class="header-title">AI BASED GOVERNMENT SCHEME ANALYZER</h1>
+        <p class="header-sub">Discover schemes you are eligible for — instantly</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-wrapper">
+    <div class="auth-box">
+      <div class="step-indicator">
+        <div class="step done">1<span>Register</span></div>
+        <div class="step-line active-line"></div>
+        <div class="step active">2<span>Login</span></div>
+        <div class="step-line"></div>
+        <div class="step">3<span>Profile</span></div>
+        <div class="step-line"></div>
+        <div class="step">4<span>Schemes</span></div>
+      </div>
+
+      <h2>Welcome Back 👋</h2>
+      <p class="subtitle">Login to access your personalized schemes</p>
+
+      <form method="POST">
+        <div class="input-group">
+          <span class="icon">👤</span>
+          <input type="text" name="username" placeholder="Username" required>
+        </div>
+        <div class="input-group">
+          <span class="icon">🔒</span>
+          <input type="password" name="password" id="password" placeholder="Password" required>
+          <span class="eye-icon" onclick="togglePass('password', this)">👁️</span>
+        </div>
+
+        {% if error %}
+        <p class="error">⚠️ {{ error }}</p>
+        {% endif %}
+
+        <button type="submit" class="btn-primary">Login →</button>
+      </form>
+
+      <p class="switch-link">Don't have an account? <a href="/register">Register here</a></p>
+    </div>
+  </div>
+
+</body>
+<script>
+function togglePass(id, el) {
+  const input = document.getElementById(id);
+  if (input.type === 'password') { input.type = 'text'; el.textContent = '🙈'; }
+  else { input.type = 'password'; el.textContent = '👁️'; }
+}
+</script>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register - AI Government Scheme Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="auth-body">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="header-icon">🏛️</span>
+      <div>
+        <h1 class="header-title">AI BASED GOVERNMENT SCHEME ANALYZER</h1>
+        <p class="header-sub">Discover schemes you are eligible for — instantly</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-wrapper">
+    <div class="auth-box">
+      <div class="step-indicator">
+        <div class="step active">1<span>Register</span></div>
+        <div class="step-line"></div>
+        <div class="step">2<span>Login</span></div>
+        <div class="step-line"></div>
+        <div class="step">3<span>Profile</span></div>
+        <div class="step-line"></div>
+        <div class="step">4<span>Schemes</span></div>
+      </div>
+
+      <h2>Create Your Account</h2>
+      <p class="subtitle">Join to find government schemes tailored for you</p>
+
+      <form method="POST" autocomplete="off" onsubmit="return validateForm()">
+        <div class="input-group">
+          <span class="icon">👤</span>
+          <input type="text" name="username" placeholder="Username" required>
+        </div>
+        <div class="input-group" id="email-group">
+          <span class="icon">📧</span>
+          <input type="email" name="email" id="email" placeholder="Gmail Address" required oninput="validateEmail()">
+        </div>
+        <small id="email-msg" class="field-msg"></small>
+
+        <div class="input-group" id="pass-group">
+          <span class="icon">🔒</span>
+          <input type="password" name="password" id="password" placeholder="Password" required oninput="checkStrength()">
+          <span class="eye-icon" onclick="togglePass('password', this)">👁️</span>
+        </div>
+        <div class="strength-bar"><div id="strength-fill"></div></div>
+        <small id="strength-msg" class="field-msg"></small>
+        <ul class="pass-rules" id="pass-rules">
+          <li id="rule-len">✘ At least 8 characters</li>
+          <li id="rule-upper">✘ One uppercase letter</li>
+          <li id="rule-lower">✘ One lowercase letter</li>
+          <li id="rule-num">✘ One number</li>
+          <li id="rule-special">✘ One special character (!@#$%^&*)</li>
+        </ul>
+
+        <div class="input-group">
+          <span class="icon">✅</span>
+          <input type="password" name="confirm" id="confirm" placeholder="Confirm Password" required oninput="checkMatch()">
+          <span class="eye-icon" onclick="togglePass('confirm', this)">👁️</span>
+        </div>
+        <small id="match-msg" class="field-msg"></small>
+
+        {% if error %}
+        <p class="error">⚠️ {{ error }}</p>
+        {% endif %}
+
+        <button type="submit" class="btn-primary">Create Account →</button>
+      </form>
+
+      <p class="switch-link">Already have an account? <a href="/login">Login here</a></p>
+    </div>
+  </div>
+
+</body>
+<script>
+function validateEmail() {
+  const val = document.getElementById('email').value;
+  const msg = document.getElementById('email-msg');
+  const gmailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+  if (!val) { msg.textContent = ''; return; }
+  if (gmailRegex.test(val)) {
+    msg.textContent = '✔ Valid Gmail address';
+    msg.className = 'field-msg pass-msg';
+  } else {
+    msg.textContent = '✘ Must be a valid @gmail.com address';
+    msg.className = 'field-msg fail-msg';
+  }
+}
+
+function checkStrength() {
+  const val = document.getElementById('password').value;
+  const fill = document.getElementById('strength-fill');
+  const msg  = document.getElementById('strength-msg');
+  const rules = {
+    len:     val.length >= 8,
+    upper:   /[A-Z]/.test(val),
+    lower:   /[a-z]/.test(val),
+    num:     /[0-9]/.test(val),
+    special: /[!@#$%^&*]/.test(val)
+  };
+  Object.keys(rules).forEach(k => {
+    const el = document.getElementById('rule-' + k);
+    el.textContent = (rules[k] ? '✔ ' : '✘ ') + el.textContent.slice(2);
+    el.className = rules[k] ? 'pass' : '';
+  });
+  const score = Object.values(rules).filter(Boolean).length;
+  const levels = ['', '20%', '40%', '60%', '80%', '100%'];
+  const colors = ['', '#e53935', '#ff9800', '#fdd835', '#66bb6a', '#2e7d32'];
+  const labels = ['', 'Very Weak', 'Weak', 'Fair', 'Strong', 'Very Strong'];
+  fill.style.width = levels[score];
+  fill.style.background = colors[score];
+  msg.textContent = score > 0 ? labels[score] : '';
+  msg.className = 'field-msg ' + (score >= 4 ? 'pass-msg' : 'fail-msg');
+}
+
+function checkMatch() {
+  const p = document.getElementById('password').value;
+  const c = document.getElementById('confirm').value;
+  const msg = document.getElementById('match-msg');
+  if (!c) { msg.textContent = ''; return; }
+  if (p === c) {
+    msg.textContent = '✔ Passwords match';
+    msg.className = 'field-msg pass-msg';
+  } else {
+    msg.textContent = '✘ Passwords do not match';
+    msg.className = 'field-msg fail-msg';
+  }
+}
+
+function validateForm() {
+  const email = document.getElementById('email').value;
+  const gmailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+  if (!gmailRegex.test(email)) {
+    document.getElementById('email-msg').textContent = '✘ Must be a valid @gmail.com address';
+    document.getElementById('email-msg').className = 'field-msg fail-msg';
+    return false;
+  }
+  const pass = document.getElementById('password').value;
+  const score = [pass.length>=8, /[A-Z]/.test(pass), /[a-z]/.test(pass), /[0-9]/.test(pass), /[!@#$%^&*]/.test(pass)].filter(Boolean).length;
+  if (score < 4) {
+    document.getElementById('strength-msg').textContent = 'Password is too weak!';
+    document.getElementById('strength-msg').className = 'field-msg fail-msg';
+    return false;
+  }
+  if (document.getElementById('password').value !== document.getElementById('confirm').value) {
+    document.getElementById('match-msg').textContent = '✘ Passwords do not match';
+    document.getElementById('match-msg').className = 'field-msg fail-msg';
+    return false;
+  }
+  return true;
+}
+function togglePass(id, el) {
+  const input = document.getElementById(id);
+  if (input.type === 'password') { input.type = 'text'; el.textContent = '🙈'; }
+  else { input.type = 'password'; el.textContent = '👁️'; }
+}
+</script>
+</html>
